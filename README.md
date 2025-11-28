@@ -12,9 +12,7 @@ It demonstrates basic CRUD operations using ASP.NET Core and an in-memory databa
 - Runs locally using `dotnet run`
 
 ## 📁 Project Structure
-- **Models/** → Pizza model  
-- **Data/** → AppDbContext  
-- **Controllers/** → PizzaController  
+- **Models/** → Pizza model   
 - **Program.cs** → Configures and runs the API
 
 ## ▶️ How to Run
